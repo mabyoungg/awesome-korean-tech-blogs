@@ -1,8 +1,10 @@
 name: Auto Format Markdown Table
 
+# 포크 PR 코드는 실행하지 않고, main에 머지된 뒤에만 정렬/포맷 후 커밋한다.
 on:
-  pull_request_target:
+  push:
     branches: [ main ]
+    paths: [ 'README.md' ]
 
 jobs:
   format:
@@ -13,9 +15,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v7
-        with:
-          repository: ${{ github.event.pull_request.head.repo.full_name }}
-          ref: ${{ github.event.pull_request.head.ref }}
 
       - name: Sort Markdown Tables
         uses: brandonhimpfen/markdown-table-sorter@v1
