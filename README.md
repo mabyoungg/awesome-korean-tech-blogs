@@ -1,6 +1,7 @@
 # Awesome-Korean-Tech-Blogs
 
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
+[![All Contributors](https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square)](#기여자-contributors)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
 > **국내외 기업들의 엔지니어링 기록이 담긴 '기술 블로그 모음' 저장소**
@@ -204,4 +205,17 @@
 > 새로운 기술 블로그 추가나 주소 수정 등 어떤 기여든 언제나 환영합니다. 편하게 PR 보내주세요!
 
 <!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/mabyoungg"><img src="https://avatars.githubusercontent.com/u/131260371?v=4&size=100" width="100px" height="100px" alt="mabyoungg"/><br /><sub><b>mabyoungg</b></sub></a><br /><a href="#maintenance-mabyoungg" title="Maintenance">🚧</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
 <!-- ALL-CONTRIBUTORS-LIST:END -->
