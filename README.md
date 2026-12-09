@@ -1,4 +1,6 @@
 # Awesome-Korean-Tech-Blogs
+<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
+<!-- ALL-CONTRIBUTORS-BADGE:END -->
 
 > **국내외 기업들의 엔지니어링 기록이 담긴 '기술 블로그 모음' 저장소**
 
@@ -13,6 +15,7 @@
 - [국내 기업 기술 블로그 (Korean Tech Blogs)](#국내-기업-기술-블로그-korean-tech-blogs)
 - [해외 기업 기술 블로그 (Global Tech Blogs)](#해외-기업-기술-블로그-global-tech-blogs)
 - [기여 방법 (Contributing)](#기여-방법-contributing)
+- [기여자 (Contributors)](#기여자-contributors)
 
 ---
 
@@ -190,3 +193,14 @@
 > **참고:** 표의 가나다순(알파벳순) 정렬 및 칸 맞춤(공백)은 PR이 머지된 후 GitHub Actions 봇이 자동으로 처리합니다. 데이터 입력 시 띄어쓰기나 정렬 순서는 신경 쓰지 않으셔도 됩니다.
 
 자세한 등록 기준과 기여 방법은 [**기여 가이드라인**](CONTRIBUTING.md)에서 확인하실 수 있습니다.
+
+---
+
+## 기여자 (Contributors)
+
+> 이 저장소를 함께 만들어 주신 분들입니다. 소중한 기여에 진심으로 감사드립니다 :)
+>
+> 새로운 기술 블로그 추가나 주소 수정 등 어떤 기여든 언제나 환영합니다. 편하게 PR 보내주세요!
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- ALL-CONTRIBUTORS-LIST:END -->
