@@ -100,6 +100,7 @@
 | 스푼랩스 / 스푼, 비글루               | https://medium.com/spoontech                                |                                                                                |
 | 쏘카                                  | https://tech.socar.kr/                                      |                                                                                |
 | 아임웹                                | https://tech.imweb.me/                                      |                                                                                |
+| 아이티이지                            | https://iteasy-system.tistory.com/                          |                                                                                |
 | 안랩클라우드메이트                    | https://techblog.ahnlabcloudmate.com/                       |                                                                                |
 | 야놀자클라우드                        | https://medium.com/yanoljacloud-tech                        |                                       🔴                                       |
 | 어피닛                                | https://blog.afinit.com/category/tech                       |                                                                                |
