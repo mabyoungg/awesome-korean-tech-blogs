@@ -169,6 +169,7 @@
 | 화해                                  | https://blog.hwahae.co.kr/category/all/tech                 |                                                                                |
 | 휴먼스케이프                          | https://medium.com/humanscape-tech                          |                                       🔴                                       |
 | 힐링페이퍼 / 강남언니                 | https://blog.gangnamunni.com/blog/tech                      |                                                                                |
+| 레브잇 / 올웨이즈 | https://blog.alwayz.co/ | [이전](https://medium.com/레브잇-테크블로그) |
 
 ---
 
