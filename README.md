@@ -74,6 +74,7 @@
 | 라인플러스                            | https://techblog.lycorp.co.jp/ko                            |                [이전](https://engineering.linecorp.com/ko/blog)                |
 | 라포랩스 / 퀸                         | https://blog.rapportlabs.kr/category/engineering            |                                                                                |
 | 래블업                                | https://www.backend.ai/ko/blog/category/engineering         |                                                                                |
+| 레브잇 / 올웨이즈                     | https://blog.alwayz.co/                                     |                  [이전](https://medium.com/레브잇-테크블로그)                  |
 | 롯데쇼핑 / 롯데ON                     | https://techblog.lotteon.com/                               |                                                                                |
 | 리디                                  | https://ridicorp.com/story-category/tech-blog/              |                                                                                |
 | 리멤버앤컴퍼니 / 리멤버               | https://tech.remember.co.kr/                                |                                                                                |
@@ -169,7 +170,6 @@
 | 화해                                  | https://blog.hwahae.co.kr/category/all/tech                 |                                                                                |
 | 휴먼스케이프                          | https://medium.com/humanscape-tech                          |                                       🔴                                       |
 | 힐링페이퍼 / 강남언니                 | https://blog.gangnamunni.com/blog/tech                      |                                                                                |
-| 레브잇 / 올웨이즈 | https://blog.alwayz.co/ | [이전](https://medium.com/레브잇-테크블로그) |
 
 ---
 
