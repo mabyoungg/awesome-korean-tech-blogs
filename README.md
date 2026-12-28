@@ -170,6 +170,10 @@
 | 화해                                  | https://blog.hwahae.co.kr/category/all/tech                 |                                                                                |
 | 휴먼스케이프                          | https://medium.com/humanscape-tech                          |                                       🔴                                       |
 | 힐링페이퍼 / 강남언니                 | https://blog.gangnamunni.com/blog/tech                      |                                                                                |
+| HL그룹(HL만도, HL클레무브) | https://www.hlworld.com/ |  |
+| 한국신용데이터 / 캐시노트 | https://blog.kcd.co.kr/ |  |
+| 아정네트웍스 / 아정당 | https://medium.com/ajd-tech |  |
+| 코리아포트원 / 포트원  | https://developers.portone.io/blog | 🔴 |
 
 ---
 
