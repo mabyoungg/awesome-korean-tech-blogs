@@ -33,6 +33,7 @@
 | CJ온스타일                            | https://medium.com/cj-onstyle                               |                                       🔴                                       |
 | CJ올리브영/ 올리브영                  | https://oliveyoung.tech/                                    |                                                                                |
 | GS리테일                              | https://gsretail.tistory.com/                               |                                                                                |
+| HL그룹(HL만도, HL클레무브)            | https://www.hlworld.com/                                    |                                                                                |
 | kt cloud                              | https://tech.ktcloud.com/                                   |                                                                                |
 | LG AI연구원                           | https://www.lgresearch.ai/blog                              |                                                                                |
 | LG CNS                                | https://www.lgcns.com/kr/moa/insight                        |                                                                                |
@@ -108,6 +109,7 @@
 | 쏘카                                  | https://tech.socar.kr/                                      |                                                                                |
 | 아이티이지                            | https://iteasy-system.tistory.com/                          |                                                                                |
 | 아임웹                                | https://tech.imweb.me/                                      |                                                                                |
+| 아정네트웍스 / 아정당                 | https://medium.com/ajd-tech                                 |                                                                                |
 | 안랩클라우드메이트                    | https://techblog.ahnlabcloudmate.com/                       |                                                                                |
 | 야놀자클라우드                        | https://medium.com/yanoljacloud-tech                        |                                       🔴                                       |
 | 어피닛                                | https://blog.afinit.com/category/tech                       |                                                                                |
@@ -144,6 +146,7 @@
 | 커넥트웨이브 / 다나와                 | https://danawalab.github.io/                                |                                                                                |
 | 컬리                                  | https://helloworld.kurly.com/                               |                                                                                |
 | 컴투스                                | https://on.com2us.com/tag/기술이야기/                       |                                                                                |
+| 코리아포트원 / 포트원                 | https://developers.portone.io/blog                          |                                       🔴                                       |
 | 코인원                                | https://medium.com/@coinone                                 |                                       🔴                                       |
 | 쿠팡                                  | https://medium.com/coupang-engineering/subpage/kr           |                                       🔴                                       |
 | 크리에이트립                          | https://medium.com/creatrip                                 |                                                                                |
@@ -165,15 +168,12 @@
 | 핀다                                  | https://medium.com/finda-tech                               |                                       🔴                                       |
 | 하이퍼엑셀                            | https://hyper-accel.github.io/                              |                                                                                |
 | 하이퍼커넥트 / 아자르                 | https://hyperconnect.github.io/                             |                                                                                |
+| 한국신용데이터 / 캐시노트             | https://blog.kcd.co.kr/                                     |                                                                                |
 | 한컴                                  | https://tech.hancom.com/                                    |                                                                                |
 | 현대오토에버                          | https://blog.naver.com/hyundai-autoever                     |                                                                                |
 | 화해                                  | https://blog.hwahae.co.kr/category/all/tech                 |                                                                                |
 | 휴먼스케이프                          | https://medium.com/humanscape-tech                          |                                       🔴                                       |
 | 힐링페이퍼 / 강남언니                 | https://blog.gangnamunni.com/blog/tech                      |                                                                                |
-| HL그룹(HL만도, HL클레무브) | https://www.hlworld.com/ |  |
-| 한국신용데이터 / 캐시노트 | https://blog.kcd.co.kr/ |  |
-| 아정네트웍스 / 아정당 | https://medium.com/ajd-tech |  |
-| 코리아포트원 / 포트원  | https://developers.portone.io/blog | 🔴 |
 
 ---
 
