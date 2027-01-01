@@ -193,6 +193,7 @@
 | OpenAI                   | https://developers.openai.com/blog                                        |      |
 | PayPal                   | https://medium.com/paypal-tech                                            |      |
 | Slack                    | https://slack.engineering/                                                |      |
+| Zipline                  | https://zipline.fast/blog                                                 |      |
 
 ---
 
